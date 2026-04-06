@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IG Growth AI</title>
+
+<style>
+
+body {
+font-family: Arial;
+background: #0f172a;
+color: white;
+text-align: center;
+margin: 0;
+}
+
+header {
+padding: 40px;
+font-size: 32px;
+font-weight: bold;
+}
+
+.container {
+margin-top: 40px;
+}
+
+input, select, button {
+padding: 12px;
+margin: 10px;
+border-radius: 8px;
+border: none;
+font-size: 16px;
+}
+
+button {
+background: #22c55e;
+color: white;
+cursor: pointer;
+}
+
+button:hover {
+background: #16a34a;
+}
+
+.result-box {
+margin-top: 30px;
+background: #1e293b;
+padding: 20px;
+border-radius: 12px;
+width: 60%;
+margin-left: auto;
+margin-right: auto;
+}
+
+footer {
+margin-top: 60px;
+padding: 20px;
+font-size: 14px;
+color: gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🚀 IG Growth AI
+</header>
+
+<div class="container">
+
+<h2>Generate Instagram Growth Strategy</h2>
+
+<input id="username" placeholder="Instagram Username">
+
+<br>
+
+<select id="niche">
+<option>Self Improvement</option>
+<option>Fitness</option>
+<option>Business</option>
+<option>Lifestyle</option>
+<option>Education</option>
+</select>
+
+<br>
+
+<select id="posting">
+<option>1 post daily</option>
+<option>2 posts daily</option>
+<option>3 posts daily</option>
+</select>
+
+<br>
+
+<button onclick="generatePlan()">
+Generate Growth Plan
+</button>
+
+<div class="result-box" id="result"></div>
+
+</div>
+
+<footer>
+Powered by AI Growth Strategy Engine
+</footer>
+
+<script>
+
+function generatePlan(){
+
+let username = document.getElementById("username").value
+let niche = document.getElementById("niche").value
+let posting = document.getElementById("posting").value
+
+document.getElementById("result").innerHTML =
+
+"🔥 Growth Plan for @" + username +
+
+"<br><br>"
+
++ "Best Reel Idea: Share a quick powerful tip about " + niche
+
++ "<br><br>"
+
++ "Hook Example: This will change how you see " + niche
+
++ "<br><br>"
+
++ "Posting Strategy: " + posting
+
++ "<br><br>"
+
++ "Best Time: 7PM – 10PM"
+
++ "<br><br>"
+
++ "Hashtags: #" + niche.replace(" ","") + "growth #viralreels #explorepage"
+
+}
+
+</script>
+
+</body>
+</html>
